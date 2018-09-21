@@ -29,8 +29,13 @@ loading of ontologies files (a) in topOnto and
 ---
 
 * Colin has python code to export/import obo file to/from the server. NRG is running a neo4j server. (account created:xin)
-* Colin: C++ code to contruct a network/vetice/edge object. 
+* Colin: C++ code to construct a network/vetice/edge object. 
 * Colin: C++ hypergeometric test for enrichment test. Accept the two comparing gene list as input.
-* R code for entrypy calculation on igraph network. Example in PPI network. Code is currently workong with undirect graph, needs to be implement to work with directional graph.
+* R code for entropy calculation on igraph network. An example in PPI network. The code is currently working with an indirect graph, needs to be implemented to work with a directional graph.
+
+
+---
+* input should not be restricted to only ontology. Design it to be more generic so that different parser can be implemented to deal with different data, such as patient record, PPI network, etc. 
+
 
 
